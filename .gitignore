@@ -1,0 +1,22 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated plots
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+ЛИТЕРАТУРА
+ПРИМЕР
+.claude
+
+Практическое задание.pdf
+
